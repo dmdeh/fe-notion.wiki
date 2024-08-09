@@ -1,6 +1,3 @@
-
-# API 명세서
-
 ## **페이지 API**
 
 ### `GET /api/pages`
